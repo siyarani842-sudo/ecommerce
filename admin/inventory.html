@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Inventory — LUMEN Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <div id="sidebar-mount"></div>
+  <div class="main">
+    <div id="topbar-mount"></div>
+    <div class="content">
+      <div class="page-head">
+        <div>
+          <div class="crumbs"><a href="index.html">Home</a> / Inventory</div>
+          <h1>Inventory</h1>
+          <p>Track stock levels across every variant and location.</p>
+        </div>
+        <div style="display:flex;gap:8px"><button class="btn btn-outline">Import</button><button class="btn btn-primary">Adjust stock</button></div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat"><div class="label">SKUs in stock</div><div class="value">1,842</div></div>
+        <div class="stat"><div class="label">Low stock</div><div class="value">5</div><div class="delta down">Needs restock</div></div>
+        <div class="stat"><div class="label">Out of stock</div><div class="value">1</div><div class="delta down">Hidden from storefront</div></div>
+        <div class="stat"><div class="label">Locations</div><div class="value">2</div><div class="delta">Warehouse · POS</div></div>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-tools">
+          <button class="pill active">All</button>
+          <button class="pill">Low stock</button>
+          <button class="pill">Out of stock</button>
+          <div class="search-mini"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input placeholder="Search SKU…"/></div>
+        </div>
+        <table>
+          <thead><tr><th>Product</th><th>SKU</th><th>Warehouse</th><th>POS</th><th>Committed</th><th>Available</th><th></th></tr></thead>
+          <tbody>
+            <tr><td><span class="thumb" style="background-image:url('/shop/images/hero.jpg')"></span><div class="prod-name"><strong>Camel Wool Overcoat</strong><small>Size M</small></div></td><td>LU-CWC-01-M</td><td>6</td><td>2</td><td>1</td><td>7</td><td class="row-actions"><button class="btn btn-ghost btn-sm">Adjust</button></td></tr>
+            <tr><td><span class="thumb" style="background-image:url('/shop/images/p3.jpg')"></span><div class="prod-name"><strong>Chestnut Ankle Boot</strong><small>Size 41</small></div></td><td>LU-CAB-04-41</td><td>2</td><td>0</td><td>0</td><td><span class="chip warning">2</span></td><td class="row-actions"><button class="btn btn-ghost btn-sm">Adjust</button></td></tr>
+            <tr><td><span class="thumb" style="background-image:url('/shop/images/cat-acc.jpg')"></span><div class="prod-name"><strong>Silk Neck Scarf</strong></div></td><td>LU-SNS-06</td><td>0</td><td>0</td><td>0</td><td><span class="chip danger">0</span></td><td class="row-actions"><button class="btn btn-ghost btn-sm">Adjust</button></td></tr>
+            <tr><td><span class="thumb" style="background-image:url('/shop/images/p4.jpg')"></span><div class="prod-name"><strong>Oat Cashmere Knit</strong><small>Size S</small></div></td><td>LU-OCK-05-S</td><td>12</td><td>3</td><td>2</td><td>13</td><td class="row-actions"><button class="btn btn-ghost btn-sm">Adjust</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="partials.js" data-page="inventory"></script>
+</body>
+</html>

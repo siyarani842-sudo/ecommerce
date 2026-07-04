@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Products — LUMEN Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <div id="sidebar-mount"></div>
+  <div class="main">
+    <div id="topbar-mount"></div>
+    <div class="content">
+
+      <div class="page-head">
+        <div>
+          <div class="crumbs"><a href="index.html">Home</a> / Products</div>
+          <h1>Products</h1>
+          <p>240 pieces · Manage the catalog shown on your storefront.</p>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-outline">Import CSV</button>
+          <a class="btn btn-primary" href="product-edit.html">+ New Product</a>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-tools">
+          <button class="pill active">All (240)</button>
+          <button class="pill">Active (218)</button>
+          <button class="pill">Draft (14)</button>
+          <button class="pill">Archived (8)</button>
+          <button class="pill">Low stock (5)</button>
+          <div class="search-mini">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input placeholder="Search by name, SKU, tag…"/>
+          </div>
+          <select style="padding:7px 10px;border:1px solid var(--line);border-radius:4px;background:var(--white)">
+            <option>All categories</option><option>Outerwear</option><option>Knitwear</option><option>Bags</option><option>Footwear</option>
+          </select>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th style="width:32px"><input type="checkbox"/></th>
+              <th>Product</th><th>SKU</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th><th style="text-align:right">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+
+        <div class="pagination">
+          <span>1–8 of 240</span>
+          <div class="pages">
+            <button>‹</button><button class="active">1</button><button>2</button><button>3</button><button>…</button><button>30</button><button>›</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="partials.js" data-page="products"></script>
+<script>
+const P=[
+ {id:1,img:"/shop/images/hero.jpg",name:"Camel Wool Overcoat",sub:"Outerwear · Camel",sku:"LU-CWC-01",cat:"Outerwear",price:389,stock:24,status:["success","Active"]},
+ {id:2,img:"/shop/images/p1.jpg",name:"Caramel Leather Tote",sub:"Bags · Caramel",sku:"LU-CLT-02",cat:"Bags",price:265,stock:41,status:["success","Active"]},
+ {id:3,img:"/shop/images/p2.jpg",name:"Cotton Everyday Shirt",sub:"Shirts · Cream",sku:"LU-CES-03",cat:"Shirts",price:95,stock:112,status:["success","Active"]},
+ {id:4,img:"/shop/images/p3.jpg",name:"Chestnut Ankle Boot",sub:"Footwear · Chestnut",sku:"LU-CAB-04",cat:"Footwear",price:310,stock:6,status:["warning","Low stock"]},
+ {id:5,img:"/shop/images/p4.jpg",name:"Oat Cashmere Knit",sub:"Knitwear · Oat",sku:"LU-OCK-05",cat:"Knitwear",price:220,stock:33,status:["success","Active"]},
+ {id:6,img:"/shop/images/cat-acc.jpg",name:"Silk Neck Scarf",sub:"Accessories · Multi",sku:"LU-SNS-06",cat:"Accessories",price:78,stock:0,status:["danger","Out of stock"]},
+ {id:7,img:"/shop/images/cat-women.jpg",name:"Tailored Trench Coat",sub:"Outerwear · Sand",sku:"LU-TTC-07",cat:"Outerwear",price:445,stock:18,status:["muted","Draft"]},
+ {id:8,img:"/shop/images/cat-men.jpg",name:"Turtleneck Merino",sub:"Knitwear · Ink",sku:"LU-TMN-08",cat:"Knitwear",price:165,stock:52,status:["success","Active"]},
+];
+document.getElementById("rows").innerHTML = P.map(p=>`
+  <tr>
+    <td><input type="checkbox"/></td>
+    <td>
+      <span class="thumb" style="background-image:url('${p.img}')"></span>
+      <div class="prod-name"><strong>${p.name}</strong><small>${p.sub}</small></div>
+    </td>
+    <td><code style="font-size:12px;color:var(--muted)">${p.sku}</code></td>
+    <td>${p.cat}</td>
+    <td>$${p.price}</td>
+    <td>${p.stock}</td>
+    <td><span class="chip ${p.status[0]}">${p.status[1]}</span></td>
+    <td>
+      <div class="row-actions">
+        <a class="btn btn-ghost btn-sm" href="product-edit.html">Edit</a>
+        <button class="btn btn-ghost btn-sm">⋯</button>
+      </div>
+    </td>
+  </tr>`).join("");
+</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Customers — LUMEN Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <div id="sidebar-mount"></div>
+  <div class="main">
+    <div id="topbar-mount"></div>
+    <div class="content">
+
+      <div class="page-head">
+        <div>
+          <div class="crumbs"><a href="index.html">Home</a> / Customers</div>
+          <h1>Customers</h1>
+          <p>1,284 total · Manage your customer base and segments.</p>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-outline">Export</button>
+          <button class="btn btn-primary">+ Add customer</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-tools">
+          <button class="pill active">All</button>
+          <button class="pill">Subscribers (612)</button>
+          <button class="pill">Repeat buyers (204)</button>
+          <button class="pill">VIP (38)</button>
+          <div class="search-mini">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input placeholder="Search customers…"/>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th style="width:32px"><input type="checkbox"/></th><th>Name</th><th>Email</th><th>Location</th><th>Orders</th><th>Spent</th><th>Segment</th><th></th></tr></thead>
+          <tbody id="crows"></tbody>
+        </table>
+        <div class="pagination">
+          <span>1–8 of 1,284</span>
+          <div class="pages"><button>‹</button><button class="active">1</button><button>2</button><button>3</button><button>…</button><button>161</button><button>›</button></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="partials.js" data-page="customers"></script>
+<script>
+const C=[
+ ["MA","Mira Alvarez","mira.alvarez@example.com","San Francisco, US",7,"$2,410",["success","VIP"]],
+ ["JW","Jonah Weiss","jonah.w@example.com","Berlin, DE",4,"$1,180",["info","Repeat"]],
+ ["PN","Priya Nair","priya.nair@example.com","Mumbai, IN",3,"$1,208",["info","Repeat"]],
+ ["CW","Chen Wei","chen.w@example.com","Shanghai, CN",1,"$95",["muted","New"]],
+ ["FH","Farah Hassan","farah.h@example.com","Dubai, AE",5,"$1,742",["success","VIP"]],
+ ["LG","Lucas Grant","lucas.g@example.com","Toronto, CA",2,"$530",["muted","New"]],
+ ["EM","Elena Moretti","elena.m@example.com","Milan, IT",9,"$3,204",["success","VIP"]],
+ ["KO","Kai Oduya","kai.o@example.com","Lagos, NG",1,"$220",["muted","New"]],
+];
+document.getElementById("crows").innerHTML=C.map(c=>`
+  <tr>
+    <td><input type="checkbox"/></td>
+    <td><div style="display:flex;align-items:center;gap:10px"><div class="avatar" style="background:var(--sand);color:var(--ink);width:32px;height:32px;font-size:11px">${c[0]}</div><strong style="font-weight:500">${c[1]}</strong></div></td>
+    <td class="muted">${c[2]}</td>
+    <td>${c[3]}</td>
+    <td>${c[4]}</td>
+    <td>${c[5]}</td>
+    <td><span class="chip ${c[6][0]}">${c[6][1]}</span></td>
+    <td class="row-actions"><button class="btn btn-ghost btn-sm">View</button></td>
+  </tr>`).join("");
+</script>
+</body>
+</html>

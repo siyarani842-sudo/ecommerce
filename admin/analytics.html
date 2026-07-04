@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Analytics — LUMEN Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <div id="sidebar-mount"></div>
+  <div class="main">
+    <div id="topbar-mount"></div>
+    <div class="content">
+      <div class="page-head">
+        <div>
+          <div class="crumbs"><a href="index.html">Home</a> / Analytics</div>
+          <h1>Analytics</h1>
+          <p>Understand how your store is performing.</p>
+        </div>
+        <div style="display:flex;gap:8px"><select style="padding:8px 12px;border:1px solid var(--line);border-radius:4px;background:var(--white)"><option>Last 30 days</option><option>Last 90 days</option><option>This year</option></select><button class="btn btn-outline">Export</button></div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat"><div class="label">Sessions</div><div class="value">42,180</div><div class="delta up">▲ 9.2%</div></div>
+        <div class="stat"><div class="label">Add-to-cart rate</div><div class="value">14.6%</div><div class="delta up">▲ 1.1%</div></div>
+        <div class="stat"><div class="label">Checkout rate</div><div class="value">6.8%</div><div class="delta down">▼ 0.4%</div></div>
+        <div class="stat"><div class="label">Returning customer rate</div><div class="value">28%</div><div class="delta up">▲ 3%</div></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head"><h3>Sales by channel</h3></div>
+          <svg viewBox="0 0 600 220" style="width:100%;height:220px">
+            <g fill="none" stroke-width="2">
+              <path d="M0,180 L60,160 L120,150 L180,120 L240,130 L300,100 L360,90 L420,70 L480,80 L540,60 L600,50" stroke="#b5622b"/>
+              <path d="M0,200 L60,195 L120,190 L180,180 L240,175 L300,170 L360,160 L420,155 L480,145 L540,140 L600,130" stroke="#3a352d" stroke-dasharray="4 4"/>
+            </g>
+          </svg>
+          <div style="display:flex;gap:20px;font-size:12px;margin-top:12px"><span><span style="display:inline-block;width:10px;height:2px;background:#b5622b;vertical-align:middle;margin-right:6px"></span>Online store</span><span><span style="display:inline-block;width:10px;height:2px;background:#3a352d;vertical-align:middle;margin-right:6px"></span>Instagram</span></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Traffic sources</h3></div>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span>Direct</span><span>42%</span></div><div style="height:6px;background:var(--panel);border-radius:3px;overflow:hidden"><div style="width:42%;height:100%;background:var(--accent)"></div></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span>Instagram</span><span>28%</span></div><div style="height:6px;background:var(--panel);border-radius:3px;overflow:hidden"><div style="width:28%;height:100%;background:var(--ink)"></div></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span>Google</span><span>18%</span></div><div style="height:6px;background:var(--panel);border-radius:3px;overflow:hidden"><div style="width:18%;height:100%;background:var(--info)"></div></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span>Newsletter</span><span>8%</span></div><div style="height:6px;background:var(--panel);border-radius:3px;overflow:hidden"><div style="width:8%;height:100%;background:var(--muted)"></div></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span>Other</span><span>4%</span></div><div style="height:6px;background:var(--panel);border-radius:3px;overflow:hidden"><div style="width:4%;height:100%;background:var(--sand)"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="partials.js" data-page="analytics"></script>
+</body>
+</html>

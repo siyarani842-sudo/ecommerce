@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Orders — LUMEN Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <div id="sidebar-mount"></div>
+  <div class="main">
+    <div id="topbar-mount"></div>
+    <div class="content">
+
+      <div class="page-head">
+        <div>
+          <div class="crumbs"><a href="index.html">Home</a> / Orders</div>
+          <h1>Orders</h1>
+          <p>All customer orders across your channels.</p>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-outline">Export</button>
+          <button class="btn btn-primary">+ Create order</button>
+        </div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat"><div class="label">Open</div><div class="value">12</div><div class="delta">Awaiting fulfillment</div></div>
+        <div class="stat"><div class="label">Unfulfilled</div><div class="value">5</div><div class="delta up">Ready to ship</div></div>
+        <div class="stat"><div class="label">Returns</div><div class="value">3</div><div class="delta">In review</div></div>
+        <div class="stat"><div class="label">Avg. order value</div><div class="value">$284</div><div class="delta up">▲ 4.2%</div></div>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-tools">
+          <button class="pill active">All</button>
+          <button class="pill">Unpaid</button>
+          <button class="pill">Paid</button>
+          <button class="pill">Processing</button>
+          <button class="pill">Shipped</button>
+          <button class="pill">Refunded</button>
+          <div class="search-mini">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input placeholder="Search orders…"/>
+          </div>
+        </div>
+        <table>
+          <thead><tr>
+            <th style="width:32px"><input type="checkbox"/></th>
+            <th>Order</th><th>Date</th><th>Customer</th><th>Payment</th><th>Fulfillment</th><th>Items</th><th>Total</th><th></th>
+          </tr></thead>
+          <tbody>
+            <tr><td><input type="checkbox"/></td><td><a href="order-detail.html"><strong>#LU-10428</strong></a></td><td>Jul 4, 10:12</td><td>Mira Alvarez</td><td><span class="chip success">Paid</span></td><td><span class="chip warning">Unfulfilled</span></td><td>2</td><td>$654.00</td><td class="row-actions"><a class="btn btn-ghost btn-sm" href="order-detail.html">Open</a></td></tr>
+            <tr><td><input type="checkbox"/></td><td><a href="order-detail.html"><strong>#LU-10427</strong></a></td><td>Jul 4, 09:41</td><td>Jonah Weiss</td><td><span class="chip success">Paid</span></td><td><span class="chip warning">Processing</span></td><td>1</td><td>$389.00</td><td class="row-actions"><a class="btn btn-ghost btn-sm" href="order-detail.html">Open</a></td></tr>
+            <tr><td><input type="checkbox"/></td><td><a href="order-detail.html"><strong>#LU-10426</strong></a></td><td>Jul 3, 18:22</td><td>Priya Nair</td><td><span class="chip success">Paid</span></td><td><span class="chip info">Shipped</span></td><td>3</td><td>$1,208.00</td><td class="row-actions"><a class="btn btn-ghost btn-sm" href="order-detail.html">Open</a></td></tr>
+            <tr><td><input type="checkbox"/></td><td><a href="order-detail.html"><strong>#LU-10425</strong></a></td><td>Jul 3, 14:05</td><td>Chen Wei</td><td><span class="chip success">Paid</span></td><td><span class="chip info">Shipped</span></td><td>1</td><td>$95.00</td><td class="row-actions"><a class="btn btn-ghost btn-sm" href="order-detail.html">Open</a></td></tr>
+            <tr><td><input type="checkbox"/></td><td><a href="order-detail.html"><strong>#LU-10424</strong></a></td><td>Jul 2, 11:33</td><td>Farah Hassan</td><td><span class="chip danger">Refunded</span></td><td><span class="chip muted">Returned</span></td><td>2</td><td>$475.00</td><td class="row-actions"><a class="btn btn-ghost btn-sm" href="order-detail.html">Open</a></td></tr>
+            <tr><td><input type="checkbox"/></td><td><a href="order-detail.html"><strong>#LU-10423</strong></a></td><td>Jul 2, 09:15</td><td>Lucas Grant</td><td><span class="chip warning">Pending</span></td><td><span class="chip muted">—</span></td><td>1</td><td>$265.00</td><td class="row-actions"><a class="btn btn-ghost btn-sm" href="order-detail.html">Open</a></td></tr>
+          </tbody>
+        </table>
+        <div class="pagination">
+          <span>1–6 of 312</span>
+          <div class="pages"><button>‹</button><button class="active">1</button><button>2</button><button>3</button><button>…</button><button>52</button><button>›</button></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="partials.js" data-page="orders"></script>
+</body>
+</html>

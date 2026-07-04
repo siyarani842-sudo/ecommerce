@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Discounts — LUMEN Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <div id="sidebar-mount"></div>
+  <div class="main">
+    <div id="topbar-mount"></div>
+    <div class="content">
+      <div class="page-head">
+        <div>
+          <div class="crumbs"><a href="index.html">Home</a> / Discounts</div>
+          <h1>Discounts</h1>
+          <p>Create promo codes and automatic discounts.</p>
+        </div>
+        <div><button class="btn btn-primary">+ Create discount</button></div>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-tools">
+          <button class="pill active">All</button>
+          <button class="pill">Active</button>
+          <button class="pill">Scheduled</button>
+          <button class="pill">Expired</button>
+          <div class="search-mini"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input placeholder="Search codes…"/></div>
+        </div>
+        <table>
+          <thead><tr><th>Code</th><th>Type</th><th>Value</th><th>Applies to</th><th>Used</th><th>Status</th><th></th></tr></thead>
+          <tbody>
+            <tr><td><code>WELCOME10</code></td><td>Percentage</td><td>10%</td><td>First order</td><td>412</td><td><span class="chip success">Active</span></td><td class="row-actions"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+            <tr><td><code>FREESHIP</code></td><td>Free shipping</td><td>—</td><td>Orders &gt; $50</td><td>1,204</td><td><span class="chip success">Active</span></td><td class="row-actions"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+            <tr><td><code>AW26-25</code></td><td>Percentage</td><td>25%</td><td>Outerwear</td><td>0</td><td><span class="chip info">Scheduled</span></td><td class="row-actions"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+            <tr><td><code>SUMMER20</code></td><td>Percentage</td><td>20%</td><td>All products</td><td>820</td><td><span class="chip muted">Expired</span></td><td class="row-actions"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="partials.js" data-page="discounts"></script>
+</body>
+</html>

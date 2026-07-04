@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Order #LU-10428 — LUMEN Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <div id="sidebar-mount"></div>
+  <div class="main">
+    <div id="topbar-mount"></div>
+    <div class="content">
+
+      <div class="page-head">
+        <div>
+          <div class="crumbs"><a href="index.html">Home</a> / <a href="orders.html">Orders</a> / #LU-10428</div>
+          <h1>Order #LU-10428</h1>
+          <p>Jul 4, 2026 · 10:12 · <span class="chip success">Paid</span> <span class="chip warning">Unfulfilled</span></p>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-outline">Print invoice</button>
+          <button class="btn btn-outline">Refund</button>
+          <button class="btn btn-primary">Fulfill items</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <div class="card">
+            <div class="card-head"><h3>Items (2)</h3></div>
+            <table>
+              <thead><tr><th>Product</th><th>SKU</th><th>Qty</th><th>Price</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr><td><span class="thumb" style="background-image:url('/shop/images/hero.jpg')"></span><div class="prod-name"><strong>Camel Wool Overcoat</strong><small>Size M</small></div></td><td>LU-CWC-01-M</td><td>1</td><td>$389</td><td>$389</td></tr>
+                <tr><td><span class="thumb" style="background-image:url('/shop/images/p1.jpg')"></span><div class="prod-name"><strong>Caramel Leather Tote</strong><small>—</small></div></td><td>LU-CLT-02</td><td>1</td><td>$265</td><td>$265</td></tr>
+              </tbody>
+            </table>
+            <div style="padding:18px 20px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px;align-items:flex-end;font-size:13.5px">
+              <div style="width:260px;display:flex;justify-content:space-between"><span class="muted">Subtotal</span><span>$654.00</span></div>
+              <div style="width:260px;display:flex;justify-content:space-between"><span class="muted">Shipping</span><span>Free</span></div>
+              <div style="width:260px;display:flex;justify-content:space-between"><span class="muted">Tax</span><span>$0.00</span></div>
+              <div style="width:260px;display:flex;justify-content:space-between;font-weight:600;font-size:15px;border-top:1px solid var(--line);padding-top:8px;margin-top:6px"><span>Total</span><span>$654.00</span></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Fulfillment</h3><button class="btn btn-outline btn-sm">Create shipping label</button></div>
+            <ul class="timeline">
+              <li class="done"><strong>Order placed</strong><small>Jul 4, 10:12 · via storefront</small></li>
+              <li class="done"><strong>Payment captured</strong><small>Jul 4, 10:12 · Stripe · $654.00</small></li>
+              <li><strong>Ready to ship</strong><small>Awaiting fulfillment</small></li>
+              <li><strong>In transit</strong><small>—</small></li>
+              <li><strong>Delivered</strong><small>—</small></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Notes</h3></div>
+            <div class="field"><textarea placeholder="Add an internal note about this order…"></textarea></div>
+            <div style="text-align:right;margin-top:10px"><button class="btn btn-primary btn-sm">Save note</button></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <div class="card-head"><h3>Customer</h3></div>
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px">
+              <div class="avatar" style="background:var(--sand);color:var(--ink)">MA</div>
+              <div><strong style="font-weight:500">Mira Alvarez</strong><div class="muted small">7 orders · $2,410 lifetime</div></div>
+            </div>
+            <div class="muted small">mira.alvarez@example.com<br/>+1 (415) 555-0184</div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Shipping address</h3><button class="btn btn-ghost btn-sm">Edit</button></div>
+            <p style="line-height:1.7">Mira Alvarez<br/>428 Valencia St, Apt 4B<br/>San Francisco, CA 94103<br/>United States</p>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Billing address</h3><button class="btn btn-ghost btn-sm">Edit</button></div>
+            <p class="muted small">Same as shipping</p>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Payment</h3></div>
+            <p><span class="chip success">Paid</span></p>
+            <p class="muted small" style="margin-top:8px">Visa ending 4242 · Stripe · txn_3PQ...</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="partials.js" data-page="orders"></script>
+</body>
+</html>

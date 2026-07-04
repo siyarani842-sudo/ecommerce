@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Appearance — LUMEN Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <div id="sidebar-mount"></div>
+  <div class="main">
+    <div id="topbar-mount"></div>
+    <div class="content">
+
+      <div class="page-head">
+        <div>
+          <div class="crumbs"><a href="index.html">Home</a> / Storefront / Appearance</div>
+          <h1>Appearance</h1>
+          <p>Customise the look and feel of your storefront.</p>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-outline">Reset</button>
+          <button class="btn btn-primary">Save theme</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <div class="card">
+            <div class="card-head"><h3>Brand identity</h3></div>
+            <div class="form-grid">
+              <div class="field full"><label>Store name</label><input type="text" value="LUMEN"/></div>
+              <div class="field full"><label>Tagline</label><input type="text" value="Modern essentials for everyday living"/></div>
+              <div class="field"><label>Logo</label><div class="uploader" style="padding:16px"><strong>Upload logo</strong><span>SVG or PNG</span></div></div>
+              <div class="field"><label>Favicon</label><div class="uploader" style="padding:16px"><strong>Upload favicon</strong><span>32×32 PNG</span></div></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Colour palette</h3></div>
+            <div class="form-grid">
+              <div class="field"><label>Background (cream)</label><div style="display:flex;gap:8px;align-items:center"><span style="width:40px;height:40px;background:#f6f1e7;border:1px solid var(--line);border-radius:4px"></span><input type="text" value="#F6F1E7"/></div></div>
+              <div class="field"><label>Ink (text)</label><div style="display:flex;gap:8px;align-items:center"><span style="width:40px;height:40px;background:#1c1a17;border-radius:4px"></span><input type="text" value="#1C1A17"/></div></div>
+              <div class="field"><label>Accent (terracotta)</label><div style="display:flex;gap:8px;align-items:center"><span style="width:40px;height:40px;background:#b5622b;border-radius:4px"></span><input type="text" value="#B5622B"/></div></div>
+              <div class="field"><label>Muted</label><div style="display:flex;gap:8px;align-items:center"><span style="width:40px;height:40px;background:#7a7266;border-radius:4px"></span><input type="text" value="#7A7266"/></div></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Typography</h3></div>
+            <div class="form-grid">
+              <div class="field"><label>Display font</label><select><option>Fraunces</option><option>Playfair Display</option><option>DM Serif Display</option></select></div>
+              <div class="field"><label>Body font</label><select><option>Inter</option><option>Söhne</option><option>Neue Haas Grotesk</option></select></div>
+              <div class="field"><label>Base font size</label><input type="text" value="15px"/></div>
+              <div class="field"><label>Heading weight</label><select><option>600</option><option>500</option><option>700</option></select></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Layout</h3></div>
+            <div class="switch-row"><div class="txt"><strong>Sticky header</strong><small>Keep the top nav visible on scroll</small></div><label class="switch"><input type="checkbox" checked/><span></span></label></div>
+            <div class="switch-row"><div class="txt"><strong>Announcement bar</strong><small>Show at top of every page</small></div><label class="switch"><input type="checkbox" checked/><span></span></label></div>
+            <div class="switch-row"><div class="txt"><strong>Product quick-add</strong><small>Show "Quick add" on product cards</small></div><label class="switch"><input type="checkbox" checked/><span></span></label></div>
+            <div class="switch-row"><div class="txt"><strong>Cart drawer</strong><small>Open a slide-in drawer instead of full page</small></div><label class="switch"><input type="checkbox" checked/><span></span></label></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <div class="card-head"><h3>Live preview</h3><a class="btn btn-ghost btn-sm" href="/shop/index.html" target="_blank">Open ↗</a></div>
+            <div style="border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--cream)">
+              <div style="padding:10px 14px;border-bottom:1px solid var(--line);font-family:Fraunces,serif;font-weight:700;letter-spacing:.1em;text-align:center">LUMEN</div>
+              <div style="aspect-ratio:4/5;background:url('/shop/images/hero.jpg') center/cover"></div>
+              <div style="padding:16px">
+                <div style="font-family:Fraunces,serif;font-size:22px;line-height:1.1;font-weight:600">Quiet luxury, <em style="color:#b5622b">worn every day.</em></div>
+                <button style="margin-top:12px;background:#1c1a17;color:#f6f1e7;padding:10px 20px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;border-radius:2px;border:none">Shop collection</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="partials.js" data-page="appearance"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pages — LUMEN Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <div id="sidebar-mount"></div>
+  <div class="main">
+    <div id="topbar-mount"></div>
+    <div class="content">
+
+      <div class="page-head">
+        <div>
+          <div class="crumbs"><a href="index.html">Home</a> / Storefront / Pages</div>
+          <h1>Homepage content</h1>
+          <p>Edit the sections that appear on your storefront home page.</p>
+        </div>
+        <div style="display:flex;gap:8px">
+          <a class="btn btn-outline" href="/shop/index.html" target="_blank">Preview ↗</a>
+          <button class="btn btn-primary">Publish changes</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <div class="card">
+            <div class="card-head"><h3>Announcement bar</h3><label class="switch"><input type="checkbox" checked/><span></span></label></div>
+            <div class="form-grid">
+              <div class="field full"><label>Message 1</label><input type="text" value="Free shipping on orders over $75"/></div>
+              <div class="field full"><label>Message 2</label><input type="text" value="30-day returns"/></div>
+              <div class="field full"><label>Message 3</label><input type="text" value="New Autumn Collection — now live"/></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Hero section</h3><label class="switch"><input type="checkbox" checked/><span></span></label></div>
+            <div class="form-grid">
+              <div class="field full"><label>Eyebrow</label><input type="text" value="Autumn / Winter 2026"/></div>
+              <div class="field full"><label>Headline</label><input type="text" value="Quiet luxury, worn every day."/></div>
+              <div class="field full"><label>Subhead</label><textarea>Considered pieces in natural fibers and warm neutrals. Made to last, made to layer.</textarea></div>
+              <div class="field"><label>Primary CTA label</label><input type="text" value="Shop the collection"/></div>
+              <div class="field"><label>Primary CTA link</label><input type="text" value="/shop.html"/></div>
+              <div class="field"><label>Secondary CTA label</label><input type="text" value="Read the journal"/></div>
+              <div class="field"><label>Secondary CTA link</label><input type="text" value="#"/></div>
+              <div class="field full"><label>Hero image</label>
+                <div class="uploader"><strong>Replace hero image</strong><span>Recommended 1600×1200</span></div>
+                <div class="media-grid" style="grid-template-columns:repeat(2,1fr);margin-top:12px"><div class="m" style="background-image:url('/shop/images/hero.jpg');aspect-ratio:16/10"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Featured products</h3><button class="btn btn-outline btn-sm">+ Add product</button></div>
+            <p class="muted small" style="margin-bottom:12px">Products shown in the "Featured" section on the homepage.</p>
+            <table>
+              <thead><tr><th>Order</th><th>Product</th><th>Category</th><th></th></tr></thead>
+              <tbody>
+                <tr><td>≡ 1</td><td><span class="thumb" style="background-image:url('/shop/images/hero.jpg')"></span><div class="prod-name"><strong>Camel Wool Overcoat</strong></div></td><td>Outerwear</td><td class="row-actions"><button class="btn btn-ghost btn-sm">Remove</button></td></tr>
+                <tr><td>≡ 2</td><td><span class="thumb" style="background-image:url('/shop/images/p1.jpg')"></span><div class="prod-name"><strong>Caramel Leather Tote</strong></div></td><td>Bags</td><td class="row-actions"><button class="btn btn-ghost btn-sm">Remove</button></td></tr>
+                <tr><td>≡ 3</td><td><span class="thumb" style="background-image:url('/shop/images/p4.jpg')"></span><div class="prod-name"><strong>Oat Cashmere Knit</strong></div></td><td>Knitwear</td><td class="row-actions"><button class="btn btn-ghost btn-sm">Remove</button></td></tr>
+                <tr><td>≡ 4</td><td><span class="thumb" style="background-image:url('/shop/images/p3.jpg')"></span><div class="prod-name"><strong>Chestnut Ankle Boot</strong></div></td><td>Footwear</td><td class="row-actions"><button class="btn btn-ghost btn-sm">Remove</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Testimonials</h3><button class="btn btn-outline btn-sm">+ Add</button></div>
+            <div class="form-grid">
+              <div class="field full"><label>Quote 1</label><textarea>The overcoat is the best piece I've bought in years — the wool is exquisite.</textarea></div>
+              <div class="field"><label>Author</label><input type="text" value="Mira A."/></div>
+              <div class="field"><label>Location</label><input type="text" value="San Francisco"/></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Newsletter section</h3><label class="switch"><input type="checkbox" checked/><span></span></label></div>
+            <div class="form-grid">
+              <div class="field full"><label>Headline</label><input type="text" value="Join the LUMEN circle"/></div>
+              <div class="field full"><label>Subhead</label><input type="text" value="10% off your first order + early access to new pieces."/></div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <div class="card-head"><h3>Pages</h3><button class="btn btn-outline btn-sm">+ New page</button></div>
+            <table>
+              <tbody>
+                <tr><td><strong style="font-weight:500">Home</strong><small style="display:block;color:var(--muted)">/</small></td><td><span class="chip success">Live</span></td></tr>
+                <tr><td><strong style="font-weight:500">Shop</strong><small style="display:block;color:var(--muted)">/shop</small></td><td><span class="chip success">Live</span></td></tr>
+                <tr><td><strong style="font-weight:500">About</strong><small style="display:block;color:var(--muted)">/about</small></td><td><span class="chip success">Live</span></td></tr>
+                <tr><td><strong style="font-weight:500">Journal</strong><small style="display:block;color:var(--muted)">/journal</small></td><td><span class="chip warning">Draft</span></td></tr>
+                <tr><td><strong style="font-weight:500">Contact</strong><small style="display:block;color:var(--muted)">/contact</small></td><td><span class="chip success">Live</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>SEO — Home</h3></div>
+            <div class="field" style="margin-bottom:12px"><label>Meta title</label><input type="text" value="LUMEN — Modern essentials for everyday living"/></div>
+            <div class="field"><label>Meta description</label><textarea>Considered pieces in natural fibers and warm neutrals. Made to last, made to layer.</textarea></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Preview</h3></div>
+            <div style="aspect-ratio:16/10;background:url('/shop/images/hero.jpg') center/cover;border-radius:6px"></div>
+            <a class="btn btn-outline btn-block" href="/shop/index.html" target="_blank" style="margin-top:12px;justify-content:center">Open storefront ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="partials.js" data-page="pages"></script>
+</body>
+</html>
